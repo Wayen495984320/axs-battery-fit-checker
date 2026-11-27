@@ -1,0 +1,39 @@
+#alltoo-axs-fit-checker {
+  box-sizing: border-box;
+  margin-block: 1.5rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid currentColor;
+  border-radius: 0.75rem;
+}
+#alltoo-axs-fit-checker h2 { margin-top: 0; }
+#alltoo-axs-fit-checker :is(input, button) {
+  box-sizing: border-box;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  padding: 0.55em 0.75em;
+  border: 1px solid currentColor;
+  border-radius: 0.35rem;
+}
+#alltoo-axs-fit-checker [data-fit-controls] label { display: block; font-weight: 600; }
+#alltoo-axs-fit-checker .axs-fit-field {
+  display: flex;
+  gap: 0.5rem;
+  margin-block: 0.35rem;
+}
+#alltoo-axs-fit-checker input { flex: 1; min-width: 0; }
+#alltoo-axs-fit-checker button { cursor: pointer; }
+#alltoo-axs-fit-checker [hidden] { display: none !important; }
+#alltoo-axs-fit-checker dl { margin-block: 1rem; }
+#alltoo-axs-fit-checker dt { font-weight: 600; }
+#alltoo-axs-fit-checker dd { margin-inline-start: 0; margin-block-end: 0.6rem; }
+#alltoo-axs-fit-checker .axs-fit-scroll { max-width: 100%; overflow: auto; }
+#alltoo-axs-fit-checker table { width: 100%; border-collapse: collapse; }
+#alltoo-axs-fit-checker :is(th, td) {
+  padding: 0.6em;
+  vertical-align: top;
+  text-align: left;
+  overflow-wrap: break-word;
+}
+#alltoo-axs-fit-checker code { overflow-wrap: anywhere; }
+#alltoo-axs-fit-checker a { text-decoration: underline; }

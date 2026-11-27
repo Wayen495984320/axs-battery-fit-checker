@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026-11-26",
+  "battery": "ALLTOO Gen 2 400 mAh USB-C replacement battery",
+  "records": [
+    {
+      "modelId": "RD-GX-E-B1",
+      "name": "GX Eagle Transmission Rear Derailleur",
+      "aliases": ["GX T-Type", "GX Eagle AXS Transmission"],
+      "interface": "removable-axs",
+      "fit": "unverified",
+      "note": "Full Mount design with a revised battery position. Check clearance around the battery and latch on your installed bike.",
+      "source": "https://www.sram.com/en/sram/models/rd-gx-e-b1",
+      "tests": []
+    },
+    {
+      "modelId": "RD-RED-1E-E1",
+      "name": "RED XPLR AXS Rear Derailleur",
+      "aliases": ["RED XPLR 13-speed", "RED XPLR Full Mount"],
+      "interface": "removable-axs",
+      "fit": "unverified",
+      "note": "Full Mount design. Check battery insertion, latch access and clearance at the frame on your setup.",
+      "source": "https://www.sram.com/en/sram/models/rd-red-1e-e1",
+      "tests": []
+    },
+    {
+      "modelId": "RD-RIV-E-D1",
+      "name": "Rival eTap AXS Rear Derailleur",
+      "aliases": ["Rival D1", "Rival AXS 12-speed rear derailleur"],
+      "interface": "removable-axs",
+      "fit": "unverified",
+      "note": "Rival D1 rear derailleur. Check the battery shell, contacts and latch against your original battery.",
+      "source": "https://www.sram.com/en/sram/models/rd-riv-e-d1",
+      "tests": []
+    },
+    {
+      "modelId": "EC-GX-AXS-A1",
+      "name": "GX Eagle AXS Controller",
+      "aliases": ["GX AXS shifter", "GX Eagle AXS handlebar controller", "CR2032"],
+      "interface": "coin-cell",
+      "fit": "different-interface",
+      "note": "This is the handlebar controller. SRAM specifies a CR2032 coin cell for this model.",
+      "source": "https://www.sram.com/en/service/models/ec-gx-axs-a1",
+      "tests": []
+    }
+  ]
+}
